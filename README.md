@@ -108,3 +108,11 @@ Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+
+or simply:
+
+pip install streamlit openai pillow
+
+### 6.2. Run the app locally
+
+streamlit run streamlit_app.py
