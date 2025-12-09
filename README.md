@@ -23,11 +23,11 @@ All personas included here are **synthetic and anonymised**; the focus is on the
 
 ## 2. Key Features
 
-- ✅ **Multimodal understanding**: the LLM reads both image and text (artist, title, etc.).
-- ✅ **Feature encoding** into a fixed “taste space” (1–5 scores on multiple dimensions).
-- ✅ **Persona similarity engine** with weighted features and a 0–100 match score.
-- ✅ **Interactive Streamlit UI** for uploading artworks and visualising matches.
-- ✅ **LLM-agnostic design**: currently uses Gemini 3 Pro via the OpenAI-compatible API, but can be adapted to other models.
+-  **Multimodal understanding**: the LLM reads both image and text (artist, title, etc.).
+-  **Feature encoding** into a fixed “taste space” (1–5 scores on multiple dimensions).
+-  **Persona similarity engine** with weighted features and a 0–100 match score.
+-  **Interactive Streamlit UI** for uploading artworks and visualising matches.
+-  **LLM-agnostic design**: currently uses Gemini 3 Pro via the OpenAI-compatible API, but can be adapted to other models.
 
 ---
 
@@ -106,13 +106,23 @@ Each persona has a vector of 1–5 scores across the same feature space as the a
 
 Install dependencies:
 
-```bash
-pip install -r requirements.txt
+
+`pip install -r requirements.txt`
 
 or simply:
 
-pip install streamlit openai pillow
+`pip install streamlit openai pillow`
 
 ### 6.2. Run the app locally
 
 streamlit run streamlit_app.py
+
+Then open the local URL shown in the terminal (typically http://localhost:8501).
+
+In the sidebar of the app:
+
+- Paste your Gemini API key in the appropriate field.
+- Make sure the model name is set to something like:
+  - gemini-3-pro-image-preview (for multimodal usage), or
+  - gemini-3-pro (for text-only parts).
+
